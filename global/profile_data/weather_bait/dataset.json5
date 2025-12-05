@@ -2,11 +2,12 @@
     dataset_id: "Temperature_BAIT_Demand_Ninja",
     version: "1.0.0",
     dataset_type: "modeled",
-    data_schema: {
-        data_schema_type: "one_table",
-        table_format: {
-            format_type: "pivoted",
-            pivoted_dimension_type: "geography",
+    data_layout: {
+        table_format: "one_table",
+        value_format: "pivoted",
+        pivoted_dimension_type: "geography",
+        data_file: {
+            path: "load_data.parquet",
         },
     },
     description: "Population-weighted building adjusted internal temperature in degrees centigrade, i.e., building-adjusted internal temperature (BAIT). Daily, country-level averages provided for weather years 1980-1922.",
