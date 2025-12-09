@@ -47,7 +47,7 @@
         {
             type: "time",
             time_type: "representative_period",
-            time_interval_type: "period_beginning",
+            time_interval_type: "period_ending",
             name: "representative_period",
             description: "representative_period",
             module: "dsgrid.dimension.standard",
