@@ -39,8 +39,8 @@
         {
             type: "metric",
             "class": "EnergyEndUse",
-            name: "metric",
-            description: "metric",
+            name: "enduse",
+            description: "Enduses for STRIDE test load shapes",
             file: "dimensions/enduses.csv",
             module: "dsgrid.dimension.standard",
         },

@@ -23,8 +23,8 @@
         {
             type: "metric",
             "class": "WeatherVariable",
-            name: "metric",
-            description: "metric",
+            name: "bait",
+            description: "Building-adjusted internal temperature",
             module: "dsgrid.dimension.standard",
             records: [
                 {

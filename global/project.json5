@@ -106,6 +106,20 @@
             },
             {
                 type: "metric",
+                "class": "WeatherVariable",
+                name: "metric",
+                description: "metric",
+                module: "dsgrid.dimension.standard",
+                records: [
+                    {
+                        id: "BAIT",
+                        name: "building-adjusted internal temperature",
+                        unit: "degree Celsius",
+                    },
+                ],
+            },
+            {
+                type: "metric",
                 "class": "StockRegression",
                 name: "metric",
                 description: "Slope, intercept, and starting year (t0) parameters for cars per capita linear regressions. Regressions describe change in the number of cars per person year over year.",

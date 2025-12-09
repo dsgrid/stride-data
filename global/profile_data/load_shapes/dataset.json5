@@ -39,8 +39,8 @@
         {
             type: "metric",
             "class": "EnergyEndUse",
-            name: "metric",
-            description: "metric",
+            name: "enduse",
+            description: "Electricity enduses in IMAGE load shapes",
             file: "dimensions/IMAGE_load_shape_enduses.csv",
             module: "dsgrid.dimension.standard",
         },

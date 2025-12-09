@@ -1,3 +1,3 @@
-id,name
-cooling,cooling
-other,other
+id,name,fuel_id,unit
+cooling,cooling,electricity,kWh
+other,other,electricity,kWh
