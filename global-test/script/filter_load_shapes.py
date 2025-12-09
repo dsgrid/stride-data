@@ -33,7 +33,7 @@ def main():
 
     # filter countries and apply test country names
     regions_to_keep = list(COUNTRIES.values())
-    columns_to_keep = ["year", "Month", "Hour", "day_type", "sector", "enduse"] + regions_to_keep
+    columns_to_keep = ["year", "month", "hour", "is_weekday", "sector", "enduse"] + regions_to_keep
     df = df[columns_to_keep]
     df = df.rename(columns={v: k for k, v in COUNTRIES.items()})
 

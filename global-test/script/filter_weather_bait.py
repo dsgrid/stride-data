@@ -20,11 +20,11 @@ def main():
 
     # filter countries and apply test country names
     regions_to_keep = list(COUNTRIES.values())
-    columns_to_keep = ["weather_year", "time_month", "time_day"] + regions_to_keep
+    columns_to_keep = ["weather_year", "month", "day"] + regions_to_keep
     df = df[columns_to_keep]
     df = df.rename(columns={v: k for k, v in COUNTRIES.items()})
 
     df.to_csv(base_dir / "profile_data" / "weather_bait" / "load_data.csv", index=False)
-    
+
 if __name__ == "__main__":
     main()
