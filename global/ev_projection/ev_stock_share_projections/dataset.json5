@@ -10,7 +10,7 @@
             path: "load_data.parquet",
             columns: [
                 {
-                    name: "country",
+                    name: "Country",
                     dimension_type: "geography",
                 },
                 {
