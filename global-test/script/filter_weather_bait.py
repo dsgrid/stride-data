@@ -15,8 +15,8 @@ def main():
     )
 
     # filter weather_year column to test weather_years
-    weather_years = pd.read_csv(base_dir / "dimensions" / "weather_years.csv")["id"].tolist()
-    df = df[df["weather_year"].isin(weather_years)]
+    weather_years = sorted(pd.read_csv(base_dir / "dimensions" / "weather_years.csv")["id"].tolist())
+    df = df[(df["weather_year"] >= weather_years[0]) & (df["weather_year"] <= weather_years[-1])]
 
     # filter countries and apply test country names
     regions_to_keep = list(COUNTRIES.values())
