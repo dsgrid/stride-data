@@ -13,7 +13,8 @@
                     dimension_type: "geography",
                 },
             ]
-        }
+        },
+        missing_associations: ["missing_associations"]
     },
     description: "Energy intensity regression parameters for STRIDE test dataset",
     data_classification: "low",

@@ -51,7 +51,7 @@
         },
     ],
     dimension_references: [],
-    trivial_dimensions: [],
+    trivial_dimensions: ["metric"],
     sector_description: "transportation",
     data_source: "STRIDE Team",
     data_source_date: "2025",
